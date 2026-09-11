@@ -1,4 +1,6 @@
 :root {
+  color-scheme: light;
+
   /* Colors (README §Design Tokens) */
   --bg: #F6F3F1;
   --ink: #484A47;
@@ -18,6 +20,19 @@
   --coral-tint: #e888731a;
   --coral-border-hover: #E8887366;
 
+  /* Decorative (Background, Portrait) */
+  --grid-line: #48493f0d;
+  --blob-coral: #E8887340;
+  --blob-slate: #5C6D7033;
+  --portrait-stripe-a: #e0ac9d33;
+  --portrait-stripe-b: #f6f3f1;
+  --selection-bg: var(--sand);
+  --selection-fg: var(--ink);
+  /* Which ThemeToggle icon is visible. Driving this from the theme blocks keeps
+     the icon correct at first paint, with no JS and no hydration mismatch. */
+  --toggle-sun: none;
+  --toggle-moon: block;
+
   /* Layout */
   --content-max: 1080px;
   --content-pad: 28px;
@@ -36,4 +51,77 @@
   --font-display: var(--font-oswald), "Oswald", sans-serif;
   --font-body: var(--font-nunito), "Nunito", system-ui, sans-serif;
   --font-mono: var(--font-mono-jb), "JetBrains Mono", monospace;
+}
+
+/* Dark theme — brand palette on the warm-dark #26221F ground.
+   Only colors are redefined; layout, radius, and font tokens are shared.
+   Applies on system preference unless [data-theme="light"] opts out. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --bg: #26221F;
+    --ink: #F0EBE7;
+    --slate: #A8A29B;
+    /* Accents hold, but coral-dark brightens so link hover gains contrast
+       on a dark ground instead of losing it. */
+    --coral: #E88873;
+    --coral-dark: #E0AC9D;
+    --sand: #E0AC9D;
+
+    --surface-40: #322D2966;
+    --surface-50: #322D2980;
+    --surface-80: #322D29cc;
+
+    --hairline-10: #f0ebe714;
+    --hairline-15: #f0ebe726;
+    --hairline-25: #f0ebe740;
+    --tag-bg: #a8a29b1f;
+    --coral-tint: #e8887326;
+    --coral-border-hover: #E8887366;
+
+    --grid-line: #f0ebe70f;
+    --blob-coral: #E8887338;
+    --blob-slate: #5C6D7052;
+    --portrait-stripe-a: #e0ac9d24;
+    --portrait-stripe-b: #322D29;
+    --selection-bg: var(--coral);
+    --selection-fg: #26221F;
+    --toggle-sun: block;
+    --toggle-moon: none;
+  }
+}
+
+/* Explicit opt-in, independent of system preference.
+   Keep in sync with the media-query block above. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #26221F;
+  --ink: #F0EBE7;
+  --slate: #A8A29B;
+  --coral: #E88873;
+  --coral-dark: #E0AC9D;
+  --sand: #E0AC9D;
+
+  --surface-40: #322D2966;
+  --surface-50: #322D2980;
+  --surface-80: #322D29cc;
+
+  --hairline-10: #f0ebe714;
+  --hairline-15: #f0ebe726;
+  --hairline-25: #f0ebe740;
+  --tag-bg: #a8a29b1f;
+  --coral-tint: #e8887326;
+  --coral-border-hover: #E8887366;
+
+  --grid-line: #f0ebe70f;
+  --blob-coral: #E8887338;
+  --blob-slate: #5C6D7052;
+  --portrait-stripe-a: #e0ac9d24;
+  --portrait-stripe-b: #322D29;
+  --selection-bg: var(--coral);
+  --selection-fg: #26221F;
+  --toggle-sun: block;
+  --toggle-moon: none;
 }

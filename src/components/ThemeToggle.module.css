@@ -1,0 +1,29 @@
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-left: 4px;
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: var(--r-chip);
+  cursor: pointer;
+  color: var(--slate);
+  transition: color 0.2s, background 0.2s;
+}
+
+.toggle:hover {
+  color: var(--coral);
+  background: var(--coral-tint);
+}
+
+/* Visibility is owned by the theme blocks in tokens.css, so the right icon is
+   painted before any JavaScript runs. */
+.sun { display: var(--toggle-sun); }
+.moon { display: var(--toggle-moon); }
+
+@media (prefers-reduced-motion: reduce) {
+  .toggle { transition: none; }
+}

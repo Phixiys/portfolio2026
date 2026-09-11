@@ -15,6 +15,11 @@ const oswald = Oswald({ subsets: ['latin'], weight: ['500', '600', '700'], varia
 const nunito = Nunito({ subsets: ['latin'], weight: ['400', '600', '700'], variable: '--font-nunito', display: 'swap' });
 const jetbrains = JetBrains_Mono({ subsets: ['latin'], weight: ['500'], variable: '--font-mono-jb', display: 'swap' });
 
+// Runs before first paint so a stored theme choice applies without a flash of
+// the wrong palette. With nothing stored, the attribute stays unset and
+// tokens.css falls through to prefers-color-scheme.
+const themeBootstrap = `try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}`;
+
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
@@ -57,7 +62,17 @@ export default async function LocaleLayout({
   const site = getSite(locale);
 
   return (
-    <html lang={locale} className={`${oswald.variable} ${nunito.variable} ${jetbrains.variable}`}>
+    // suppressHydrationWarning: themeBootstrap sets data-theme on <html> before
+    // React hydrates, so this one element legitimately differs from the server
+    // HTML. It applies only to this element's own attributes, not the subtree.
+    <html
+      lang={locale}
+      className={`${oswald.variable} ${nunito.variable} ${jetbrains.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeBootstrap }} />
+      </head>
       <body>
         <Background />
         <Nav locale={locale} site={site} />

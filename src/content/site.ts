@@ -32,6 +32,7 @@ export type Site = {
     testimonialsTitle: string;
     testimonialsNote: string;
     menuAria: string;
+    themeAria: string;
   };
 };
 
@@ -114,6 +115,7 @@ const sv: Site = {
     testimonialsTitle: 'Vad andra säger',
     testimonialsNote: '// platshållare — byt mot riktiga citat',
     menuAria: 'Meny',
+    themeAria: 'Växla mellan ljust och mörkt tema',
   },
 };
 
@@ -182,6 +184,7 @@ const en: Site = {
     testimonialsTitle: 'What people say',
     testimonialsNote: '// placeholders — swap for real quotes',
     menuAria: 'Menu',
+    themeAria: 'Switch between light and dark theme',
   },
 };
 

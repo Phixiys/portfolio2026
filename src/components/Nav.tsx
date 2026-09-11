@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { locales, localeShort, type Locale } from '@/i18n/config';
 import type { Site } from '@/content/site';
+import ThemeToggle from './ThemeToggle';
 import styles from './Nav.module.css';
 
 const clean = (s: string) => (s !== '/' && s.endsWith('/') ? s.slice(0, -1) : s);
@@ -77,6 +78,7 @@ export default function Nav({ locale, site }: { locale: Locale; site: Site }) {
         <div className={styles.links}>
           {navLinks(styles.link, true)}
           {langSwitch}
+          <ThemeToggle label={site.ui.themeAria} />
           <a className={styles.resume} href={site.resumePath} download>
             {site.ui.resume}
           </a>
@@ -101,6 +103,7 @@ export default function Nav({ locale, site }: { locale: Locale; site: Site }) {
           {navLinks(styles.menuLink, false)}
           <div className={styles.menuFooter}>
             {langSwitch}
+            <ThemeToggle label={site.ui.themeAria} />
             <a className={styles.resume} href={site.resumePath} download>
               {site.ui.resume}
             </a>

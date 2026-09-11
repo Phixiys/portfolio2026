@@ -5,7 +5,7 @@
   overflow: hidden;
 }
 .placeholder {
-  background-image: repeating-linear-gradient(135deg, #e0ac9d33 0 12px, #f6f3f1 12px 24px);
+  background-image: repeating-linear-gradient(135deg, var(--portrait-stripe-a) 0 12px, var(--portrait-stripe-b) 12px 24px);
   display: flex;
   align-items: center;
   justify-content: center;

@@ -15,7 +15,7 @@ html, body {
 a { color: var(--coral); text-decoration: none; }
 a:hover { color: var(--coral-dark); }
 
-::selection { background: var(--sand); color: var(--ink); }
+::selection { background: var(--selection-bg); color: var(--selection-fg); }
 
 h1, h2, h3, p { margin: 0; }
 button { font: inherit; }

@@ -17,8 +17,8 @@ const en: Role[] = [
   {
     company: 'Independent Consultant',
     role: 'Full Stack Developer',
-    dates: '2025 — NOW',
-    period: '9 mo',
+    dates: '2025 — 2026',
+    period: '12 mo',
     place: 'Stockholm, SE',
     mode: 'Hybrid',
     summary: [
@@ -31,7 +31,7 @@ const en: Role[] = [
     company: 'Svensk Fastighetsförmedling',
     role: 'Senior Front End Developer',
     dates: '2023 — 2025',
-    period: '2 yr 4 mo',
+    period: '2 yr 3 mo',
     place: 'Stockholm, SE',
     mode: 'Hybrid',
     summary: [
@@ -45,7 +45,7 @@ const en: Role[] = [
     company: 'Netigate',
     role: 'Senior Front End Developer',
     dates: '2021 — 2022',
-    period: '1 yr 5 mo',
+    period: '1 yr 2 mo',
     place: 'Stockholm, SE',
     mode: 'On-site',
     summary: [
@@ -57,7 +57,7 @@ const en: Role[] = [
     company: 'Improove',
     role: 'Senior Front End Developer',
     dates: '2021',
-    period: '9 mo',
+    period: '4 mo',
     place: 'Stockholm, SE',
     mode: 'On-site',
     summary: [
@@ -105,7 +105,7 @@ const en: Role[] = [
     company: 'tretton37',
     role: 'Front End Developer',
     dates: '2017 — 2018',
-    period: '1 yr 7 mo',
+    period: '1 yr 6 mo',
     place: 'Greater Stockholm',
     mode: 'On-site',
     summary: [
@@ -131,8 +131,8 @@ const sv: Role[] = [
   {
     company: 'Egen Verksamhet',
     role: 'Fullstackutvecklare',
-    dates: '2025 — NU',
-    period: '9 mån',
+    dates: '2025 — 2026',
+    period: '12 mån',
     place: 'Stockholm, SE',
     mode: 'På plats',
     summary: [
@@ -145,7 +145,7 @@ const sv: Role[] = [
     company: 'Svensk Fastighetsförmedling',
     role: 'Senior frontendutvecklare',
     dates: '2023 — 2025',
-    period: '2 år 4 mån',
+    period: '2 år 3 mån',
     place: 'Stockholm, SE',
     mode: 'Hybrid',
     summary: [
@@ -157,7 +157,7 @@ const sv: Role[] = [
     company: 'Netigate',
     role: 'Senior frontendutvecklare',
     dates: '2021 — 2022',
-    period: '1 år 5 mån',
+    period: '1 år 2 mån',
     place: 'Stockholm, SE',
     mode: 'På plats',
     summary: [
@@ -169,7 +169,7 @@ const sv: Role[] = [
     company: 'Improove',
     role: 'Senior frontendutvecklare',
     dates: '2021',
-    period: '9 mån',
+    period: '4 mån',
     place: 'Stockholm, SE',
     mode: 'På plats',
     summary: [
@@ -218,7 +218,7 @@ const sv: Role[] = [
     company: 'tretton37',
     role: 'Frontendutvecklare',
     dates: '2017 — 2018',
-    period: '1 år 7 mån',
+    period: '1 år 6 mån',
     place: 'Storstockholm',
     mode: 'På plats',
     summary: [

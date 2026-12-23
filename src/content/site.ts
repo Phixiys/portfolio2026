@@ -59,7 +59,7 @@ const sv: Site = {
   heroLead:
     'Senior frontend-utvecklare i Stockholm med över 10 års erfarenhet av att bygga skalbara webbapplikationer och lösa komplexa användarutmaningar. Specialitet: att förstå vad kunder behöver, inte bara vad de frågar om.',
   stats: [
-    { value: '11', suffix: '+', label: 'År i branschen' },
+    { value: '10', suffix: '+', label: 'År i branschen' },
     { value: '8', suffix: '', label: 'Företag' },
     { value: '20', suffix: '+', label: 'Levererade varumärken' },
   ],
@@ -128,7 +128,7 @@ const en: Site = {
   heroLead:
     "Senior frontend developer in Stockholm with over 10 years of experience building scalable web applications and solving complex user challenges. Specialty: understanding what customers actually need, not just what they ask for.",
   stats: [
-    { value: '11', suffix: '+', label: 'Years shipping' },
+    { value: '10', suffix: '+', label: 'Years shipping' },
     { value: '8', suffix: '', label: 'Companies' },
     { value: '20', suffix: '+', label: 'Brands delivered' },
   ],
